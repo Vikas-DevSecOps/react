@@ -12,7 +12,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Build Application
         run: echo "Building application"
@@ -20,5 +19,5 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Build Application
+      - name: Deploy Application
         run: echo "Building application"
