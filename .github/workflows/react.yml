@@ -16,3 +16,9 @@ jobs:
     steps:
       - name: Build Application
         run: echo "Building application"
+
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build Application
+        run: echo "Building application"
