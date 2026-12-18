@@ -1,23 +1,25 @@
-name: CI Pipeline
+name: React Application
 on:
   push:
     branches: [main]
-
   pull_request:
-    branches: [main]
-
+     branches: [main]
   workflow_dispatch:
 
 jobs:
-  build:
+  Test:
     runs-on: ubuntu-latest
     steps:
-      - name: Build Application
-        run: echo "Building application"
+      - name: checkout
+        run: echo Test
 
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    steps:
-      - name: Deploy Application
-        run: echo "Building application"
+  Build:
+     runs-on: ubuntu-latest
+     steps:
+      - name: checkout
+        run: echo build
+       
+    
+    
+    
+
