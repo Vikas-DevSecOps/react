@@ -10,18 +10,18 @@ jobs:
   Test:
     runs-on: ubuntu-latest
     steps:
-      - name: checkout
+      - name: Test
         run: echo Test
 
   Build:
      needs: Test
      runs-on: ubuntu-latest
      steps:
-      - name: Test
+      - name: Build
         run: echo build
        
   Deploy:
-     needs: Deploy
+     needs: Build
      runs-on: ubuntu-latest
      steps:
       - name: Deploy
